@@ -1,6 +1,6 @@
 # About
 
-`R` code for manuscript _A mixture multiverse replication approach to explore estimand differences between studies: Application to the effects of discontinuing versus initiating ADHD pharmaceutical treatment_ (Varnet Pérez & Biele, 2025), included as third article in my PhD dissertation and now submitted for publication as a corrected updated version.
+`R` code for manuscript _A mixture multiverse replication approach to explore estimand differences between studies: Application to the effects of discontinuing versus initiating ADHD pharmaceutical treatment_ (Varnet Pérez & Biele, 2026), included as third article in my PhD dissertation and now submitted for publication as a corrected updated version.
 
 Consists of three scripts:
 
