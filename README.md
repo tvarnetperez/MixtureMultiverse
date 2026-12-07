@@ -16,5 +16,5 @@ An error in the implementation of the treatment operationalization in the origin
   `<= 90` instead of `< 90`.
 - Unintended exclusion of observations with missing GPA for all universes, given a difference in how `data.table` deals with conjunction of logical conditions versus the use of `%in%`
 - There was a swapped mapping of the washout and non-washout groups due to the default ordering alphabetical ordering of logical factors.
-- 'Mirorring' of confidence intervals had an error in implementation.
+- 'Mirroring' of confidence intervals had an error in implementation.
 - Expected sign has been added as a visualization layer in Hamming plots.
