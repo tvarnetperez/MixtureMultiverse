@@ -10,4 +10,11 @@ Consists of three scripts:
 
 ## Difference between submitted version and thesis version
 
-An error in the implementation of the treatment operationalization in the original thesis version script was found (a ninety days cut-off had been coded as thirty days). Thus, the results do not accurately reflect a replication of the study in the Norwegian population. The error has been corrected in the submitted version.
+An error in the implementation of the treatment operationalization in the original thesis version script was found (a ninety days cut-off had been coded as thirty days). Thus, the results do not accurately reflect a replication of the study in the Norwegian population. The error has been corrected in the submitted version. Other errors have also been corrected:
+
+- Treatment operationalization no longer uses strict inequalities, in line with the original KHF study; i.e.
+  `<= 90` instead of `< 90`.
+- Unintended exclusion of observations with missing GPA for all universes, given a difference in how `data.table` deals with conjunction of logical conditions versus the use of `%in%`
+- There was a swapped mapping of the washout and non-washout groups due to the default ordering alphabetical ordering of logical factors.
+- 'Mirorring' of confidence intervals had an error in implementation.
+- Expected sign has been added as a visualization layer in Hamming plots.
