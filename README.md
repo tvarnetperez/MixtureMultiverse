@@ -18,3 +18,4 @@ An error in the implementation of the treatment operationalization in the origin
 - There was a swapped mapping of the washout and non-washout groups due to the default ordering alphabetical ordering of logical factors.
 - 'Mirroring' of confidence intervals had an error in implementation.
 - Expected sign has been added as a visualization layer in Hamming plots.
+- Further restricted universes with KHF treatment operationalization to birth cohorts up to 2004, since 2005--2007 did not have a full follow-up until grade 10
